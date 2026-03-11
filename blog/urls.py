@@ -1,0 +1,10 @@
+from django.urls import path
+from . import views 
+
+# Define the URL patterns for the blog app
+# The empty string '' means that this URL pattern will match the root URL of the blog app
+# The name 'post_list' can be used to refer to this URL pattern in templates and other parts of the code
+
+urlpatterns = [
+    path('', views.post_list, name='post_list'),
+]
